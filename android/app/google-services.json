@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "62460081651",
+    "project_id": "image-formatter-df954",
+    "storage_bucket": "image-formatter-df954.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:62460081651:android:57fe365741cd82b3418e86",
+        "android_client_info": {
+          "package_name": "com.slns.image_formatter"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCOBgAGriiz_gekwdBZTPTokXpZMb7ilwo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
